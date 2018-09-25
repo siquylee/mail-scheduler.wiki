@@ -18,3 +18,9 @@
 ## Delete existing mail schedule
 
 - Just delete the correspondent row in Google spreadsheet file
+
+## Change default timezone
+
+The script operates within `(GMT+07:00) Hanoi` zone by default. To change default timezone
+- Open Google script editor by choosing `Tools\Script editor` in Google spreadsheet app
+- Within Google script editor , choose `File\Project properties` then select `Info` tab
