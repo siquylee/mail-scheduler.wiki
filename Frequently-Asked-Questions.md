@@ -4,7 +4,7 @@
 
 ## Recurring Emails
 
-#3 Privacy
+## Privacy
 
 ## Uninstallation
 
