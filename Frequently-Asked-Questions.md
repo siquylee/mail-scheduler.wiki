@@ -83,3 +83,22 @@ Yes, recurring email works same as scheduled email. You can update recurring ema
 ## Uninstallation
 
 ## Misc
+
+### What is the price of Mail Scheduler?
+
+Absolutely Free
+
+***
+
+### I would like to give feedback. How do I reach you?
+
+Please feel free to reach out on the [Mail Scheduler Google Group](https://groups.google.com/forum/#!forum/mail-scheduler) if you have any questions or feedback.
+
+***
+
+###  Does it work with Google Apps?
+
+Yes, indeed.
+
+***
+
