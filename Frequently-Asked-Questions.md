@@ -74,6 +74,10 @@ In the data entry form, select one of three recurring option (**Daily** or **Wee
 
 ***
 
+### How can I modify recurring emails' schedule?
+
+Yes, recurring email works same as scheduled email. You can update recurring emails' schedule directly in Google Spreadsheet. The easiest way is delete the existing then create the new one.
+
 ## Privacy
 
 ## Uninstallation
