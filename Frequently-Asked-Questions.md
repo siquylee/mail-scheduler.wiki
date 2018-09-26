@@ -2,7 +2,7 @@
 
 ### What is Mail Scheduler?
 
-Mail Scheduler is a set of collection Google Spreadsheet file with embedded Google App Script (GAS) & Google Forms template to schedule Gmail emails.
+Mail Scheduler is a set of collection Google Spreadsheet file with embedded Google App Script (GAS) & Google Forms template to schedule Gmail emails. **Mail Scheduler is NOT a web app or browser extension.** If you are familiar with Microsoft Office, you can think Mail Scheduler is Excel macro-enabled workbook.
 
 ***
 
@@ -80,8 +80,6 @@ Yes, recurring email works same as scheduled email. You can update recurring ema
 
 ## Privacy
 
-## Uninstallation
-
 ## Misc
 
 ### What is the price of Mail Scheduler?
@@ -101,4 +99,8 @@ Please feel free to reach out on the [Mail Scheduler Google Group](https://group
 Yes, indeed.
 
 ***
+
+###  How can I uninstall Mail Scheduler?
+
+You need to delete Mail Scheduler files (Google Spreadsheet & Forms) and remove the authorization you gave to Mail Scheduler to access your Gmail data. To remove your authorization for Mail Scheduler to access your Gmail data, go to [this page](https://myaccount.google.com/permissions), then **Remove Access** from Mail Scheduler.
 
