@@ -48,6 +48,18 @@ See [Delete existing mail schedule](https://github.com/siquylee/mail-scheduler/w
 
 ***
 
+### Can I edit scheduled emails before their delivery time?
+
+From Google Spreadsheet file, find the row contains email that you want to modify and make your edits. 
+
+***
+
+### Do I need my computer/browser open for automatic delivery?
+
+No, you don’t need to keep your browser or computer running. After you schedule an email, it will be delivered according to the schedule regardless of your computer is on or off. 
+
+***
+
 ## Recurring Emails
 
 ## Privacy
