@@ -6,9 +6,9 @@ Mail Scheduler is a set of collection Google Spreadsheet file with embedded Goog
 
 ***
 
-### How do I install Mail Scheduler
+### How do I install Mail Scheduler?
 
-See [Installation](https://github.com/siquylee/mail-scheduler/wiki#installation) section in Homepage wiki page
+See [Installation](https://github.com/siquylee/mail-scheduler/wiki#installation) section
 
 ***
 
@@ -20,13 +20,31 @@ See [Installation](https://github.com/siquylee/mail-scheduler/wiki#installation)
 
 ### How do I schedule emails to be sent later?
 
-See [Add new mail schedule](https://github.com/siquylee/mail-scheduler/wiki#add-new-mail-schedule) section in Homage wiki page
+See [Add new mail schedule](https://github.com/siquylee/mail-scheduler/wiki#add-new-mail-schedule) section
 
 ***
 
 ### How do I know my email is scheduled?
 
 When you schedule a date for an email through Google Forms, the data is placed in your Google Spreadsheet file. A new script trigger will be created with the delivery time. You can see the unique id of script trigger in **Uid** column.
+
+***
+
+### How do I know my email has been sent at its scheduled time?
+
+When your email is sent automatically, it is placed in your Sent folder, as with any other sent email.
+
+***
+
+### How do I reschedule an email to a different date & time?
+
+See [Update existing mail schedule](https://github.com/siquylee/mail-scheduler/wiki#update-existing-mail-schedule) section
+
+***
+
+### What if I want to cancel a scheduled automatic delivery?
+
+See [Delete existing mail schedule](https://github.com/siquylee/mail-scheduler/wiki#delete-existing-mail-schedule) section 
 
 ***
 
