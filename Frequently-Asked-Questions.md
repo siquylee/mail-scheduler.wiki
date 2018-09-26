@@ -24,6 +24,12 @@ See [Add new mail schedule](https://github.com/siquylee/mail-scheduler/wiki#add-
 
 ***
 
+### How do I create recurring emails?
+
+In the data entry form, select one of three recurring option (**Daily** or **Weekly** or **Monthly**)
+
+***
+
 ### How do I know my email is scheduled?
 
 When you schedule a date for an email through Google Forms, the data is placed in your Google Spreadsheet file. A new script trigger will be created with the delivery time. You can see the unique id of script trigger in **Uid** column.
@@ -38,7 +44,7 @@ When your email is sent automatically, it is placed in your Sent folder, as with
 
 ### How do I reschedule an email to a different date & time?
 
-See [Update existing mail schedule](https://github.com/siquylee/mail-scheduler/wiki#update-existing-mail-schedule) section
+See [Update existing mail schedule](https://github.com/siquylee/mail-scheduler/wiki#update-existing-mail-schedule) section. Recurring email works same as scheduled email. You can update recurring emails' schedule directly in Google Spreadsheet. The easiest way is delete the existing then create the new one.
 
 ***
 
@@ -64,21 +70,18 @@ No, you don’t need to keep your browser or computer running. After you schedul
 
 Mail Scheduler operates from within (GMT+07:00) time zone by default. However, if you pick a time zone, your message will be delivered at the time you specify within the zone you choose. See [Change default timezone](https://github.com/siquylee/mail-scheduler/wiki#change-default-timezone)
 
-***
-
-## Recurring Emails
-
-### How do I create recurring emails?
-
-In the data entry form, select one of three recurring option (**Daily** or **Weekly** or **Monthly**)
-
-***
-
-### How can I modify recurring emails' schedule?
-
-Yes, recurring email works same as scheduled email. You can update recurring emails' schedule directly in Google Spreadsheet. The easiest way is delete the existing then create the new one.
-
 ## Privacy
+
+### How does Mail Scheduler access my emails? Do you have my password?
+
+Mail Scheduler does not have access to your Gmail password. It works with Google’s OpenID/OAuth2 authorization under your supervision. You can always revoke Mail Scheduler’s access to your Gmail account.
+
+***
+
+### Why Mail Scheduler needs permission to send email as me?
+
+To be able to send email, the script need to needs your permission.
+
 
 ## Misc
 
@@ -103,4 +106,3 @@ Yes, indeed.
 ###  How can I uninstall Mail Scheduler?
 
 You need to delete Mail Scheduler files (Google Spreadsheet & Forms) and remove the authorization you gave to Mail Scheduler to access your Gmail data. To remove your authorization for Mail Scheduler to access your Gmail data, go to [this page](https://myaccount.google.com/permissions), then **Remove Access** from Mail Scheduler.
-
