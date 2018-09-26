@@ -20,7 +20,7 @@ See [Installation](https://github.com/siquylee/mail-scheduler/wiki#installation)
 
 ### How do I schedule emails to be sent later?
 
-See [Add new mail schedule](https://github.com/siquylee/mail-scheduler/wiki#add-new-mail-schedule) section
+See [Add new mail schedule](https://github.com/siquylee/mail-scheduler/wiki#add-new-mail-schedule) section. Remember to select **None** option in **Recurring** field
 
 ***
 
@@ -60,7 +60,19 @@ No, you don’t need to keep your browser or computer running. After you schedul
 
 ***
 
+### What about time zone support?
+
+Mail Scheduler operates from within (GMT+07:00) time zone by default. However, if you pick a time zone, your message will be delivered at the time you specify within the zone you choose. See [Change default timezone](https://github.com/siquylee/mail-scheduler/wiki#change-default-timezone)
+
+***
+
 ## Recurring Emails
+
+### How do I create recurring emails?
+
+In the data entry form, select one of three recurring option (**Daily** or **Weekly** or **Monthly**)
+
+***
 
 ## Privacy
 
