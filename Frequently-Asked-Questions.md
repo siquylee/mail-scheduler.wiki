@@ -38,7 +38,8 @@ When you schedule a date for an email through Google Forms, the data is placed i
 
 ### How do I know my email has been sent at its scheduled time?
 
-When your email is sent automatically, it is placed in your Sent folder, as with any other sent email.
+* When your email is sent automatically, it is placed in your Sent folder, as with any other sent email.
+* It also update running status in **Status** column, `OK` value means everything went well.
 
 ***
 
