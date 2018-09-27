@@ -14,7 +14,7 @@ See [Installation](https://github.com/siquylee/mail-scheduler/wiki#installation)
 
 ### Do I need to install Mail Scheduler to each of my computers/browsers if I use more than one?
 
-**NO**. It does not depend on Internet browsers on your computers. You just need to copy Mail Scheduler template files to your Google Drive.
+**NO**. It does not depend on Internet browsers on your computers.
 
 ## Scheduling Emails
 
