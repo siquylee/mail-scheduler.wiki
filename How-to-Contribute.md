@@ -1,4 +1,4 @@
-We always welcome contributions to help make Mail Scheduler better. Please take a moment to read this document if you would like to contribute. Please feel free to reach out on the [Mail Scheduler Google Group](https://groups.google.com/forum/#!forum/mail-scheduler) if you have any questions.
+We always welcome contributions to help make Mail Scheduler better. Please star our GitHub repo star and take a moment to read this document if you would like to contribute. Please feel free to reach out on the [Mail Scheduler Google Group](https://groups.google.com/forum/#!forum/mail-scheduler) if you have any questions.
 
 ## Reporting issues
 
