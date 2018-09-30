@@ -1,6 +1,6 @@
 # Installation
 - Go to [Mail Scheduler folder](http://bit.ly/mail-scheduler)
-- Copy 2 `Mail Scheduler` files (Google Spreadsheet & Form file) to **your own Google Drive** (You might rename the copied files)
+- Copy 2 `Mail Scheduler` files (Google Spreadsheet & Form file) to **your own Google Drive** (You might rename the copied files). _Please do not try on the template directly because it will send mail under my Gmail account_.
 - Open `Mail Scheduler` spreadsheet file
 - The script will add an additional menu named `Mail Scheduler` in Google Spreadsheet app menu
 - Click `Mail Scheduler\Install script` menu item
