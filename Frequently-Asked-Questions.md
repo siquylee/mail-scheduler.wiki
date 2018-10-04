@@ -61,6 +61,12 @@ From Google Spreadsheet file, find the row contains email that you want to modif
 
 ***
 
+### Have you considered adding yearly recurring messages and for floating holidays?
+
+These types of mail could be considered as non-recurring because it would be sent once each year. You can select **None** value in recurring option when scheduling email.
+
+***
+
 ### Do I need my computer/browser open for automatic delivery?
 
 No, you don’t need to keep your browser or computer running. After you schedule an email, it will be delivered according to the schedule regardless of your computer is on or off. 
