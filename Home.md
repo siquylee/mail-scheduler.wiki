@@ -21,6 +21,8 @@
 
 ## Change default timezone
 
-The script operates within `(GMT+07:00) Hanoi` zone by default. To change default timezone
+The default timezone of the script is the same as the containing Google Spreadsheet. To change default timezone
 - Open Google script editor by choosing `Tools\Script editor` in Google spreadsheet app
 - Within Google script editor , choose `File\Project properties` then select `Info` tab
+OR
+-  Open the Google Spreadsheet, go to File and then Spreadsheet settings to see/set your default timezone.
