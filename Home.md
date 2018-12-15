@@ -6,6 +6,21 @@
 - Click `Mail Scheduler\Install script` menu item
 - You'll see one of the authorization dialogs shown here when it is run
 
+![Imgur](https://i.imgur.com/8IZcnxY.png)
+
+Click **Continue** button to continue. On July 18, 2017 Google announced new security protections to reduce risk from unverified apps. This announcement came in response to continued work to prevent phishing attacks that have used Google Apps Script. As part of this newly created Apps Script projects in certain circumstances will present the user a _**This app isn’t verified**_ screen. The user can take steps to dismiss the warning and authorize the app alternatively the developer can submit their app to Google to become verified. 
+
+![Imgur](https://i.imgur.com/TboeDzH.png)
+
+Click **Advanced**
+
+![Imgur](https://i.imgur.com/8vtw3Dc.png)
+
+* Click **Go to Mail Scheduler (unsafe)**
+* Confirm scopes and click **Allow**
+
+![Imgur](https://i.imgur.com/cFBmCla.png)
+
 # Demo
 
 * Create mail scheduler by filling the form at http://bit.ly/ms-form
