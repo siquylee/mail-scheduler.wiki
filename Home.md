@@ -4,6 +4,9 @@
 - Open `Mail Scheduler` spreadsheet file
 - The script will add an additional menu named `Mail Scheduler` in Google Spreadsheet app menu
 - Click `Mail Scheduler\Install script` menu item
+
+![Imgur](https://i.imgur.com/yZtxbRr.png)
+
 - You'll see one of the authorization dialogs shown here when it is run
 
 ![Imgur](https://i.imgur.com/8IZcnxY.png)
