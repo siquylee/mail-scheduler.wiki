@@ -6,6 +6,11 @@
 - Click `Mail Scheduler\Install script` menu item
 - You'll see one of the authorization dialogs shown here when it is run
 
+# Demo
+
+* Create mail scheduler by filling the form at http://bit.ly/ms-form
+* To view data after create scheduler, go to http://bit.ly/ms-sheet
+
 ## Add new mail schedule
 
 - Open data entry form by selecting `Form\Go to live form` in Google Spreadsheet app menu
