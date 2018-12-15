@@ -14,7 +14,7 @@ Click **Continue** button to continue. On July 18, 2017 Google announced new sec
 
 Click **Advanced**
 
-![Imgur](https://i.imgur.com/8vtw3Dc.png)
+![Imgur](https://i.imgur.com/odEKf6T.png)
 
 * Click **Go to Mail Scheduler (unsafe)**
 * Confirm scopes and click **Allow**
